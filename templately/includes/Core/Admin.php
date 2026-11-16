@@ -337,6 +337,7 @@ class Admin extends Base {
 			'allowed_mime_types'      => get_allowed_mime_types(),
 			'is_free_user'            => $global_user === false || isset( $global_user['plan'] ) && $global_user['plan'] == 'free',
 			'is_disconnected'         => ! empty( $global_user['is_disconnected'] ),
+			'promo_footer'            => self::promo_footer(),
 			'tour_status'             => Options::get_instance()->get( 'tour_status', [] ),
 			// Host-capability map (spec 053) — the ONE delivery point for every
 			// Templately bundle (admin SPA and editor surfaces all localize here).
@@ -380,6 +381,42 @@ class Admin extends Base {
 	}
 
 	/**
+	 * Campaign copy for the library-page promo footer (free users only).
+	 *
+	 * The footer shows its default copy all year. While a campaign below is
+	 * inside its start/expire window, its copy replaces the default. To run a
+	 * new campaign, add an entry here; nothing on the client needs to change.
+	 *
+	 * @return array{text: string, button: string, link: string}|null Null = show the default copy.
+	 */
+	public static function promo_footer() {
+		$campaigns = [
+			'black_friday_2026' => [
+				'start'  => strtotime( '12:00:01am 15th November, 2026' ),
+				'expire' => strtotime( '11:59:59pm 14th December, 2026' ),
+				'text'   => __( 'Up to 64% off Templately Pro. Unlock 6,500+ templates, AI editing and unlimited Workspace with team cloud sharing.', 'templately' ),
+				'button' => __( 'Upgrade To Pro Now', 'templately' ),
+				'link'   => Helper::web_url() . '#pricing',
+			],
+		];
+
+		// Same clock as wp-notice (site-timezone timestamp), so the footer and the
+		// dashboard notice switch on and off at the same moment.
+		$now = intval( current_time( 'timestamp' ) );
+		foreach ( $campaigns as $campaign ) {
+			if ( $now >= $campaign['start'] && $now <= $campaign['expire'] ) {
+				return [
+					'text'   => $campaign['text'],
+					'button' => $campaign['button'],
+					'link'   => $campaign['link'],
+				];
+			}
+		}
+
+		return null;
+	}
+
+	/**
 	 * Admin notices for Review and others.
 	 *
 	 * @since 2.0.0
@@ -397,6 +434,17 @@ class Admin extends Base {
 			'styles'         => TEMPLATELY_ASSETS . 'css/notices.css',
 			'priority'       => 2,
 		] );
+
+		// wp-notice enqueues this sheet under "{id}-notice-system" with no version, so
+		// WordPress appends the WP version and browsers keep the old CSS after a plugin
+		// update. Registering the handle first makes wp-notice's enqueue reuse it.
+		$notices_css = TEMPLATELY_PATH . 'assets/css/notices.css';
+		wp_register_style(
+			'templately-notice-system',
+			TEMPLATELY_ASSETS . 'css/notices.css',
+			[],
+			TEMPLATELY_VERSION . ( file_exists( $notices_css ) ? '.' . filemtime( $notices_css ) : '' )
+		);
 
 		$global_user     = Options::get_instance()->get( 'user', false, get_current_user_id() );
 		$download_counts = Options::get_instance()->get( 'total_download_counts', 0, get_current_user_id() );
@@ -490,23 +538,32 @@ class Admin extends Base {
 			// 	]
 			// ] );
 
-			// spring_savings_2026 notice
-			$_notice_text_spring_savings_2026 = '<p style="margin-top: 0; margin-bottom: 0px;">🌸 Spring Savings: Design Website Quickly With 6,500+ Elementor & Gutenberg Templates, Including AI-Powered Features ⚡️ – Now <strong>Flat 50% OFF!</strong></p>';
+			// black_friday_2026 notice
+			$_notice_text_black_friday_2026 = sprintf(
+				'<p style="margin-top: 0; margin-bottom: 0px;"><strong>🛍️ %1$s</strong> %2$s <strong>%3$s</strong></p>',
+				__( 'Black Friday Sale:', 'templately' ),
+				__( 'Skip the blank page. Design with 6,500+ Elementor & Gutenberg templates, edit them with AI and launch in minutes –', 'templately' ),
+				__( 'up to 64% OFF!', 'templately' )
+			);
 
-			$_spring_savings_2026 = [
-				'thumbnail' => templately()->assets->icon( 'logos/logo-full.svg' ),
-				'html'      => $_notice_text_spring_savings_2026,
+			$_black_friday_2026 = [
+				// Exact logo asset from the Figma design (178.995x44.301).
+				'thumbnail' => templately()->assets->icon( 'logos/logo-notice.svg' ),
+				'html'      => $_notice_text_black_friday_2026,
 				'links'     => [
-					'later'     => [
+					'later'            => [
 						'link'       => Helper::web_url() . '#pricing',
-						'target'     => '_blank',
 						'label'      => __( 'Upgrade To Pro Now', 'templately' ),
+						// wp-notice only prints keys inside 'attributes'; a top-level
+						// 'target' is silently dropped (QA 2026-11-15: opened in the same tab).
 						'attributes' => [
-							'class' => 'button button-primary',
+							'class'  => 'button button-primary',
+							'target' => '_blank',
+							'rel'    => 'noopener noreferrer',
 						]
 					],
 					'never_show_again' => [
-						'label'      => __( 'Maybe Later', 'templately' ),
+						'label'      => __( 'I Want To Pay Full Price', 'templately' ),
 						'attributes' => [
 							'data-dismiss' => true,
 							'class'        => 'button button-link dismiss-btn',
@@ -515,17 +572,32 @@ class Admin extends Base {
 				],
 			];
 
-			$notices->add( 'spring_savings_2026', $_spring_savings_2026, [
-				'start'       => $notices->strtotime('00:00:01AM 8th April, 2026'),
+			$notices->add( 'black_friday_2026', $_black_friday_2026, [
+				// Plain strtotime(): $notices->strtotime() only handles RELATIVE
+				// offsets ('+7 day'); an absolute date there parses to 0 (= "already started").
+				'start'       => strtotime( '12:00:01am 15th November, 2026' ),
 				'recurrence'  => false,
 				'dismissible' => true,
 				'refresh'     => TEMPLATELY_VERSION,
-				"expire"      => strtotime( '11:59:59pm 10th May, 2026' ),
-				'display_if'  => !wp_is_mobile(),
+				'expire'      => strtotime( '11:59:59pm 14th December, 2026' ),
+				'display_if'  => ! wp_is_mobile(),
 				'screens'     => [
 					'dashboard',
 				],
 			] );
+
+			// The design is set in Inter, which scripts() does not load on the
+			// Dashboard (it returns early for index.php).
+			add_action( 'admin_enqueue_scripts', function ( $hook ) {
+				if ( 'index.php' === $hook ) {
+					wp_enqueue_style(
+						'templately-inter',
+						set_url_scheme( '//fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap' ),
+						[],
+						null
+					);
+				}
+			} );
 
 			$holiday_text = sprintf(
 				'<p style="margin-top: 0; margin-bottom: 0px;"> 🎁 %s <strong>%s</strong> %s</p>',

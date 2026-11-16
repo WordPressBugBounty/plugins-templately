@@ -1,4 +1,13 @@
 == Changelog ==
+= 3.9.1 - 16-11-2026 =
+Improved: The promotion bar at the bottom of the template library is easier to tell apart from the templates above it.
+Fixed: The template library showed only the first page of Blocks, Pages and Packs, with no way to see more.
+Fixed: Going to page 2 of search results did not load new templates.
+Fixed: The last row of templates touched the bar at the bottom of the library.
+Fixed: The Templately menu and the "Edit with Templately AI" button could disappear from the block editor toolbar, or flash and vanish after "Show Templately Buttons".
+Fixed: When Edit with AI could not make a change, its message showed technical details and could suggest rephrasing when that would not help.
+Few minor bug fixes and improvements
+
 = 3.9.0 - 05-11-2026 =
 Added: Edit with AI (Alpha) in the Elementor and Gutenberg editors. Describe a change in the chat panel and Templately AI edits the page for you.
 Added: Free AI credits for new users to try Edit with AI.

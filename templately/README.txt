@@ -5,7 +5,7 @@ Tags: templates, elementor template, Gutenberg template, landing page, WoCommerc
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 3.9.0
+Stable tag: 3.9.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -32,6 +32,12 @@ Generate engaging, niche-specific copies for your entire website instantly with 
 Templately AI works on a credit-based system. Each time you generate content, a small number of credits is used, depending on the content type and length. You can choose a plan with AI credits that fits your needs, and if you run out, you can easily purchase additional AI credits to keep generating high-quality copy instantly.
 
 https://www.youtube.com/watch?v=Isv4RY7I02E
+
+### ✨ Edit with Templately AI (Alpha)
+
+Edit your pages in plain words, right inside the Elementor or Gutenberg editor. Click **Edit with Templately AI** in the editor top bar, describe the change, and Templately AI applies it to the page: rewrite text, adjust colors, fonts and spacing, reorder sections, or add a new section from the Templately library.
+
+Type @ to point the AI at a specific section, and undo any AI edit just like your own. Edit with AI uses Templately AI credits, and eligible new users get [free credits](https://templately.com/ai-editor) to try it.
 
 ### 🔥 Full Site Import
 
@@ -153,6 +159,15 @@ Visit [WPDeveloper](https://wpdeveloper.com/) to learn more about how to do bett
 
 
 == Changelog ==
+= 3.9.1 - 16-11-2026 =
+Improved: The promotion bar at the bottom of the template library is easier to tell apart from the templates above it.
+Fixed: The template library showed only the first page of Blocks, Pages and Packs, with no way to see more.
+Fixed: Going to page 2 of search results did not load new templates.
+Fixed: The last row of templates touched the bar at the bottom of the library.
+Fixed: The Templately menu and the "Edit with Templately AI" button could disappear from the block editor toolbar, or flash and vanish after "Show Templately Buttons".
+Fixed: When Edit with AI could not make a change, its message showed technical details and could suggest rephrasing when that would not help.
+Few minor bug fixes and improvements
+
 = 3.9.0 - 05-11-2026 =
 Added: Edit with AI (Alpha) in the Elementor and Gutenberg editors. Describe a change in the chat panel and Templately AI edits the page for you.
 Added: Free AI credits for new users to try Edit with AI.

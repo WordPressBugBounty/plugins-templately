@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the Templately plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Templately 3.9.0\n"
+"Project-Id-Version: Templately 3.9.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/templately\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-05T09:02:44+00:00\n"
+"POT-Creation-Date: 2026-11-16T10:34:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: templately\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #. Author of the plugin
 #: templately.php
-#: includes/Core/Admin.php:668
+#: includes/Core/Admin.php:740
 #: modules/block-patterns/PatternRegistrar.php:349
 #: modules/mcp-server/Auth/OAuth/ConsentScreen.php:617
 #: modules/mcp-server/Auth/OAuth/ConsentScreen.php:625
@@ -175,70 +175,90 @@ msgctxt "Screen reader text for the items list heading on the post type listing 
 msgid "Templates list"
 msgstr ""
 
-#: includes/Core/Admin.php:409
+#: includes/Core/Admin.php:397
+msgid "Up to 64% off Templately Pro. Unlock 6,500+ templates, AI editing and unlimited Workspace with team cloud sharing."
+msgstr ""
+
+#: includes/Core/Admin.php:398
+#: includes/Core/Admin.php:556
+msgid "Upgrade To Pro Now"
+msgstr ""
+
+#: includes/Core/Admin.php:457
 #, php-format
 msgid "We hope you're enjoying %s! Could you please do us a favor and give us a review on %s to help us spread the word and boost our motivation?"
 msgstr ""
 
-#: includes/Core/Admin.php:418
+#: includes/Core/Admin.php:466
 msgid "Sure, you deserve it!"
 msgstr ""
 
-#: includes/Core/Admin.php:422
+#: includes/Core/Admin.php:470
 #: assets/js/post-import-feedback.js:1
 msgid "I already did"
 msgstr ""
 
-#: includes/Core/Admin.php:429
-#: includes/Core/Admin.php:509
+#: includes/Core/Admin.php:477
 msgid "Maybe Later"
 msgstr ""
 
-#: includes/Core/Admin.php:441
+#: includes/Core/Admin.php:489
 msgid "I need help"
 msgstr ""
 
-#: includes/Core/Admin.php:445
+#: includes/Core/Admin.php:493
 msgid "Never show again"
 msgstr ""
 
-#: includes/Core/Admin.php:503
-msgid "Upgrade To Pro Now"
-msgstr ""
-
-#: includes/Core/Admin.php:532
-msgid "Get"
-msgstr ""
-
-#: includes/Core/Admin.php:533
-msgid "Templately PRO"
-msgstr ""
-
-#: includes/Core/Admin.php:534
-msgid "with up to 60% OFF & unlock 6500+ ready WordPress templates to power up web design in 2025."
-msgstr ""
-
-#: includes/Core/Admin.php:540
-msgid "GET PRO Lifetime Access"
+#: includes/Core/Admin.php:544
+msgid "Black Friday Sale:"
 msgstr ""
 
 #: includes/Core/Admin.php:545
+msgid "Skip the blank page. Design with 6,500+ Elementor & Gutenberg templates, edit them with AI and launch in minutes –"
+msgstr ""
+
+#: includes/Core/Admin.php:546
+msgid "up to 64% OFF!"
+msgstr ""
+
+#: includes/Core/Admin.php:566
+msgid "I Want To Pay Full Price"
+msgstr ""
+
+#: includes/Core/Admin.php:604
+msgid "Get"
+msgstr ""
+
+#: includes/Core/Admin.php:605
+msgid "Templately PRO"
+msgstr ""
+
+#: includes/Core/Admin.php:606
+msgid "with up to 60% OFF & unlock 6500+ ready WordPress templates to power up web design in 2025."
+msgstr ""
+
+#: includes/Core/Admin.php:612
+msgid "GET PRO Lifetime Access"
+msgstr ""
+
+#: includes/Core/Admin.php:617
 msgid "No, I'll Pay Full Price Later"
 msgstr ""
 
-#: includes/Core/Admin.php:660
+#: includes/Core/Admin.php:732
 msgid "Install Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:663
+#: includes/Core/Admin.php:735
 msgid "Activate Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:669
+#: includes/Core/Admin.php:741
 msgid "requires"
 msgstr ""
 
-#: includes/Core/Admin.php:670
+#: includes/Core/Admin.php:742
 #: modules/full-site-import/Runners/ElementorContent.php:25
 #: modules/single-import/REST/Dependencies.php:123
 #: assets/js/templately.js:17
@@ -248,15 +268,15 @@ msgstr ""
 msgid "Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:671
+#: includes/Core/Admin.php:743
 msgid "plugin to be installed and activated. Please install Elementor to continue."
 msgstr ""
 
-#: includes/Core/Admin.php:693
+#: includes/Core/Admin.php:765
 msgid "Open settings page"
 msgstr ""
 
-#: includes/Core/Admin.php:694
+#: includes/Core/Admin.php:766
 msgid "Templates Library"
 msgstr ""
 
@@ -457,7 +477,7 @@ msgid "Templately AI Editor"
 msgstr ""
 
 #: modules/ai-editor/EditorPage.php:153
-#: assets/js/ai-editor.js:18
+#: assets/js/ai-editor.js:16
 msgid "Edit with Templately AI"
 msgstr ""
 
@@ -3474,6 +3494,26 @@ msgid "Templately AI edit"
 msgstr ""
 
 #: assets/js/ai-editor.js:1
+msgid "I couldn't make that change: this element doesn't have that setting on your site. Your page was left as it was."
+msgstr ""
+
+#: assets/js/ai-editor.js:1
+msgid "I couldn't make that change because the page changed while I was working. Your page was left as it was. Please try again."
+msgstr ""
+
+#: assets/js/ai-editor.js:1
+msgid "I couldn't make that change safely, so your page was left as it was. Please try again, or describe the change differently."
+msgstr ""
+
+#: assets/js/ai-editor.js:1
+msgid "I can't change images or media in this version. Your page was left as it was."
+msgstr ""
+
+#: assets/js/ai-editor.js:1
+msgid "I couldn't apply that change safely, so your page was left as it was. Please try again."
+msgstr ""
+
+#: assets/js/ai-editor.js:1
 msgid "Something went wrong. Your page was not changed."
 msgstr ""
 
@@ -3623,7 +3663,7 @@ msgid "Applying to the page…"
 msgstr ""
 
 #: assets/js/ai-editor.js:5
-#: assets/js/ai-editor.js:13
+#: assets/js/ai-editor.js:12
 msgid "Checking the page…"
 msgstr ""
 
@@ -3822,99 +3862,91 @@ msgstr ""
 msgid "some other content stopped displaying — reload the editor to restore it"
 msgstr ""
 
-#. translators: %s: technical rejection detail (element id + key)
-#: assets/js/ai-editor.js:13
-#: assets/js/ai-editor.js:14
-#, js-format
-msgid "I couldn't apply that change safely, so your page was left exactly as it was (%s). Try rephrasing, or target a section with @."
-msgstr ""
-
-#: assets/js/ai-editor.js:13
-#: assets/js/ai-editor.js:14
+#: assets/js/ai-editor.js:12
 msgid "The editor rejected that change, so nothing was modified."
 msgstr ""
 
-#: assets/js/ai-editor.js:13
+#: assets/js/ai-editor.js:12
 msgid "The values were written but the page does not show them; press Ctrl/⌘+Z to take them back."
 msgstr ""
 
-#: assets/js/ai-editor.js:14
+#: assets/js/ai-editor.js:12
 msgid "You're out of Templately credits, so no edit was attempted. Top up from your Templately account, then try again."
 msgstr ""
 
 #. translators: 1: the unknown @section handles, 2: the page's @section handles
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 #, js-format
 msgid "There's no %1$s on this page. It has %2$s."
 msgstr ""
 
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 msgid "You're out of Templately credits, so no edit was attempted. Top up from your Templately account to continue."
 msgstr ""
 
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 msgid "Your Templately session has ended. Please sign in again from the Templately dashboard."
 msgstr ""
 
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 msgid "I couldn't get the settings I needed for that section. @mention it and I'll start fresh."
 msgstr ""
 
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 msgid "Yes, apply it site-wide."
 msgstr ""
 
-#: assets/js/ai-editor.js:15
+#: assets/js/ai-editor.js:13
 msgid "No, cancel that."
 msgstr ""
 
 #. translators: %s: section name
-#: assets/js/ai-editor.js:16
+#: assets/js/ai-editor.js:14
 #, js-format
 msgid "“%s” is a Pro section. Upgrade your Templately subscription to add it to your page."
 msgstr ""
 
-#: assets/js/ai-editor.js:16
+#: assets/js/ai-editor.js:14
 msgid "Upgrade subscription"
 msgstr ""
 
-#: assets/js/ai-editor.js:16
+#: assets/js/ai-editor.js:14
 msgid "I couldn't verify this section's required plugins, so nothing was inserted. Try again in a moment."
 msgstr ""
 
-#: assets/js/ai-editor.js:16
+#: assets/js/ai-editor.js:14
 msgid "Required plugin"
 msgstr ""
 
 #. translators: %s: plugin name
-#: assets/js/ai-editor.js:17
+#: assets/js/ai-editor.js:15
 #, js-format
 msgid "“%s” couldn’t be installed, so the section wasn’t added. Your page is unchanged."
 msgstr ""
 
-#: assets/js/ai-editor.js:17
+#: assets/js/ai-editor.js:15
 msgid "A required plugin"
 msgstr ""
 
-#: assets/js/ai-editor.js:17
+#: assets/js/ai-editor.js:15
 msgid "A required plugin couldn't be installed, so nothing was inserted."
 msgstr ""
 
-#: assets/js/ai-editor.js:17
+#: assets/js/ai-editor.js:15
 msgid "If it looks empty, reload the editor to finish loading the newly-installed plugin."
 msgstr ""
 
 #. translators: %s: name of the inserted section
-#: assets/js/ai-editor.js:18
+#: assets/js/ai-editor.js:16
 #, js-format
 msgid "“%s” is in - edit it like anything else. Remember to save the page."
 msgstr ""
 
-#: assets/js/ai-editor.js:18
+#: assets/js/ai-editor.js:16
 msgid "That section couldn't be inserted. Your page is unchanged."
 msgstr ""
 
-#: assets/js/ai-editor.js:18
+#: assets/js/ai-editor.js:16
 msgid "Show me more options"
 msgstr ""
 
