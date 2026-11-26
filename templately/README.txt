@@ -5,7 +5,7 @@ Tags: templates, elementor template, Gutenberg template, landing page, WoCommerc
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 3.9.1
+Stable tag: 3.9.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -17,7 +17,7 @@ Templately is an AI-powered WordPress templates cloud for Elementor and Gutenber
 
 Templately is an AI-powered WordPress template cloud for Elementor and Gutenberg. It offers 6,500+ ready template designs that cover a wide range of website niches. Using the ready templates, you can effortlessly design high-converting websites without any code.
 
-What makes Templately unique is its **Full Site Import** feature, allowing you to import templates in just one click, and an AI Content Generator to generate entire website copy instantly. Also, the My WorkSpace and My Cloud storage enable smooth design collaboration, allowing you to manage all your designs in one place with [Templately](https://templately.com/). Features include:
+What makes Templately unique is its **Full Site Import** feature, allowing you to import templates in just one click, and an AI Content Generator to generate entire website copy instantly. Also, the My Workspace and My Cloud storage enable smooth design collaboration, allowing you to manage all your designs in one place with [Templately](https://templately.com/). Features include:
 
 ### ✨ Stunning FREE Templates
 
@@ -47,9 +47,9 @@ Templately Full Site Import allows you to import your entire ready templates pac
 
 Save and upload your designed templates to the cloud using Templately’s My Cloud storage feature and access all your saved templates anytime from any device.
 
-### 🤝 ‘My WorkSpace’ For Smooth Collaboration
+### 🤝 ‘My Workspace’ For Smooth Collaboration
 
-Invite your team members to design in collaboration using the Templately ‘My WorkSpace’. This allows you to involve others in designing websites.
+Invite your team members to design in collaboration using the Templately ‘My Workspace’. This allows you to involve others in designing websites.
 
 ### 🚀 Seamless Integration With Popular Page Builders
 
@@ -155,10 +155,19 @@ Visit [WPDeveloper](https://wpdeveloper.com/) to learn more about how to do bett
 2. Saving Templates in Cloud
 3. Template Gallery
 4. Templately My Clouds
-5. Templately My WorkSpace
+5. Templately My Workspace
 
 
 == Changelog ==
+= 3.9.2 - 26-11-2026 =
+Added: Rename templates saved in My Cloud right from the plugin.
+Fixed: The sign-in screen background and some My Cloud menu icons were missing since 3.8.0.
+Fixed: The loading logo in the Templately AI panel was too large and not centred.
+Fixed: On narrow screens, the Templately buttons in the block editor pushed the Publish button off screen.
+Fixed: The save to cloud screen kept re-rendering and filled the browser console with errors.
+Fixed: Opening My Cloud while signed out sent requests that failed before the sign-in screen showed.
+Few minor bug fixes and improvements
+
 = 3.9.1 - 16-11-2026 =
 Improved: The promotion bar at the bottom of the template library is easier to tell apart from the templates above it.
 Fixed: The template library showed only the first page of Blocks, Pages and Packs, with no way to see more.

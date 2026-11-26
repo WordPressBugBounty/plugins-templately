@@ -1,4 +1,13 @@
 == Changelog ==
+= 3.9.2 - 26-11-2026 =
+Added: Rename templates saved in My Cloud right from the plugin.
+Fixed: The sign-in screen background and some My Cloud menu icons were missing since 3.8.0.
+Fixed: The loading logo in the Templately AI panel was too large and not centred.
+Fixed: On narrow screens, the Templately buttons in the block editor pushed the Publish button off screen.
+Fixed: The save to cloud screen kept re-rendering and filled the browser console with errors.
+Fixed: Opening My Cloud while signed out sent requests that failed before the sign-in screen showed.
+Few minor bug fixes and improvements
+
 = 3.9.1 - 16-11-2026 =
 Improved: The promotion bar at the bottom of the template library is easier to tell apart from the templates above it.
 Fixed: The template library showed only the first page of Blocks, Pages and Packs, with no way to see more.

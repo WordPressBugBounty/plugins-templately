@@ -2,14 +2,14 @@
 # This file is distributed under the same license as the Templately plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Templately 3.9.1\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/templately\n"
+"Project-Id-Version: Templately 3.9.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/templately-release-3.9.2\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-16T10:34:44+00:00\n"
+"POT-Creation-Date: 2026-11-26T05:36:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: templately\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #. Author of the plugin
 #: templately.php
-#: includes/Core/Admin.php:740
+#: includes/Core/Admin.php:1070
 #: modules/block-patterns/PatternRegistrar.php:349
 #: modules/mcp-server/Auth/OAuth/ConsentScreen.php:617
 #: modules/mcp-server/Auth/OAuth/ConsentScreen.php:625
@@ -40,7 +40,7 @@ msgstr ""
 
 #. Description of the plugin
 #: templately.php
-msgid "The Best Templates Cloud for Elementor & Gutenberg. Get access to stunning templates, WorkSpace, Cloud Library & many more."
+msgid "The Best Templates Cloud for Elementor & Gutenberg. Get access to stunning templates, Workspace, Cloud Library & many more."
 msgstr ""
 
 #. Author URI of the plugin
@@ -65,200 +65,218 @@ msgstr ""
 msgid "Site successfully migrated. You can now import templates."
 msgstr ""
 
-#: includes/Core/Admin.php:54
+#: includes/Core/Admin.php:56
 msgctxt "Post type general name"
 msgid "Theme Builders"
 msgstr ""
 
-#: includes/Core/Admin.php:55
+#: includes/Core/Admin.php:57
 msgctxt "Post type singular name"
 msgid "Theme Builder"
 msgstr ""
 
-#: includes/Core/Admin.php:56
+#: includes/Core/Admin.php:58
 msgctxt "Admin Menu text"
 msgid "Theme Builder"
 msgstr ""
 
-#: includes/Core/Admin.php:57
+#: includes/Core/Admin.php:59
 msgctxt "Add New on Toolbar"
 msgid "Book"
 msgstr ""
 
-#: includes/Core/Admin.php:58
+#: includes/Core/Admin.php:60
 msgid "Add New"
 msgstr ""
 
-#: includes/Core/Admin.php:59
+#: includes/Core/Admin.php:61
 #: assets/js/templately.js:32
 msgid "Add New Template"
 msgstr ""
 
-#: includes/Core/Admin.php:60
+#: includes/Core/Admin.php:62
 msgid "New Template"
 msgstr ""
 
-#: includes/Core/Admin.php:61
+#: includes/Core/Admin.php:63
 #: assets/js/templately.js:17
 msgid "Edit Template"
 msgstr ""
 
-#: includes/Core/Admin.php:62
+#: includes/Core/Admin.php:64
 #: assets/js/templately.js:14
 #: assets/js/templately.js:17
 msgid "View Template"
 msgstr ""
 
-#: includes/Core/Admin.php:63
+#: includes/Core/Admin.php:65
 msgid "All Templates"
 msgstr ""
 
-#: includes/Core/Admin.php:64
+#: includes/Core/Admin.php:66
 #: assets/js/templately.js:14
 msgid "Search Templates"
 msgstr ""
 
-#: includes/Core/Admin.php:65
+#: includes/Core/Admin.php:67
 msgid "Parent Templates:"
 msgstr ""
 
-#: includes/Core/Admin.php:66
+#: includes/Core/Admin.php:68
 msgid "No templates found."
 msgstr ""
 
-#: includes/Core/Admin.php:67
+#: includes/Core/Admin.php:69
 msgid "No templates found in Trash."
 msgstr ""
 
-#: includes/Core/Admin.php:68
+#: includes/Core/Admin.php:70
 msgctxt "Overrides the “Featured Image” phrase for this post type. Added in 4.3"
 msgid "Template Cover Image"
 msgstr ""
 
-#: includes/Core/Admin.php:69
+#: includes/Core/Admin.php:71
 msgctxt "Overrides the “Set featured image” phrase for this post type. Added in 4.3"
 msgid "Set cover image"
 msgstr ""
 
-#: includes/Core/Admin.php:70
+#: includes/Core/Admin.php:72
 msgctxt "Overrides the “Remove featured image” phrase for this post type. Added in 4.3"
 msgid "Remove cover image"
 msgstr ""
 
-#: includes/Core/Admin.php:71
+#: includes/Core/Admin.php:73
 msgctxt "Overrides the “Use as featured image” phrase for this post type. Added in 4.3"
 msgid "Use as cover image"
 msgstr ""
 
-#: includes/Core/Admin.php:72
+#: includes/Core/Admin.php:74
 msgctxt "The post type archive label used in nav menus. Default “Post Archives”. Added in 4.4"
 msgid "Template archives"
 msgstr ""
 
-#: includes/Core/Admin.php:74
+#: includes/Core/Admin.php:76
 msgctxt "Overrides the “Uploaded to this post”/”Uploaded to this page” phrase (used when viewing media attached to a post). Added in 4.4"
 msgid "Uploaded to this template"
 msgstr ""
 
-#: includes/Core/Admin.php:75
+#: includes/Core/Admin.php:77
 msgctxt "Screen reader text for the filter links heading on the post type listing screen. Default “Filter posts list”/”Filter pages list”. Added in 4.4"
 msgid "Filter templates list"
 msgstr ""
 
-#: includes/Core/Admin.php:76
+#: includes/Core/Admin.php:78
 msgctxt "Screen reader text for the pagination heading on the post type listing screen. Default “Posts list navigation”/”Pages list navigation”. Added in 4.4"
 msgid "Templates list navigation"
 msgstr ""
 
-#: includes/Core/Admin.php:77
+#: includes/Core/Admin.php:79
 msgctxt "Screen reader text for the items list heading on the post type listing screen. Default “Posts list”/”Pages list”. Added in 4.4"
 msgid "Templates list"
 msgstr ""
 
-#: includes/Core/Admin.php:397
+#: includes/Core/Admin.php:435
+#: includes/Core/Admin.php:493
 msgid "Up to 64% off Templately Pro. Unlock 6,500+ templates, AI editing and unlimited Workspace with team cloud sharing."
 msgstr ""
 
-#: includes/Core/Admin.php:398
-#: includes/Core/Admin.php:556
+#: includes/Core/Admin.php:436
+#: includes/Core/Admin.php:883
 msgid "Upgrade To Pro Now"
 msgstr ""
 
-#: includes/Core/Admin.php:457
+#: includes/Core/Admin.php:492
+msgid "Black Friday Is On!"
+msgstr ""
+
+#: includes/Core/Admin.php:494
+msgid "View Deals"
+msgstr ""
+
+#: includes/Core/Admin.php:495
+#: assets/js/templately.js:20
+msgid "Dismiss"
+msgstr ""
+
+#: includes/Core/Admin.php:731
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/Core/Admin.php:778
 #, php-format
 msgid "We hope you're enjoying %s! Could you please do us a favor and give us a review on %s to help us spread the word and boost our motivation?"
 msgstr ""
 
-#: includes/Core/Admin.php:466
+#: includes/Core/Admin.php:792
 msgid "Sure, you deserve it!"
 msgstr ""
 
-#: includes/Core/Admin.php:470
+#: includes/Core/Admin.php:796
 #: assets/js/post-import-feedback.js:1
 msgid "I already did"
 msgstr ""
 
-#: includes/Core/Admin.php:477
+#: includes/Core/Admin.php:803
 msgid "Maybe Later"
 msgstr ""
 
-#: includes/Core/Admin.php:489
+#: includes/Core/Admin.php:816
 msgid "I need help"
 msgstr ""
 
-#: includes/Core/Admin.php:493
+#: includes/Core/Admin.php:820
 msgid "Never show again"
 msgstr ""
 
-#: includes/Core/Admin.php:544
+#: includes/Core/Admin.php:871
 msgid "Black Friday Sale:"
 msgstr ""
 
-#: includes/Core/Admin.php:545
+#: includes/Core/Admin.php:872
 msgid "Skip the blank page. Design with 6,500+ Elementor & Gutenberg templates, edit them with AI and launch in minutes –"
 msgstr ""
 
-#: includes/Core/Admin.php:546
+#: includes/Core/Admin.php:873
 msgid "up to 64% OFF!"
 msgstr ""
 
-#: includes/Core/Admin.php:566
+#: includes/Core/Admin.php:893
 msgid "I Want To Pay Full Price"
 msgstr ""
 
-#: includes/Core/Admin.php:604
+#: includes/Core/Admin.php:934
 msgid "Get"
 msgstr ""
 
-#: includes/Core/Admin.php:605
+#: includes/Core/Admin.php:935
 msgid "Templately PRO"
 msgstr ""
 
-#: includes/Core/Admin.php:606
+#: includes/Core/Admin.php:936
 msgid "with up to 60% OFF & unlock 6500+ ready WordPress templates to power up web design in 2025."
 msgstr ""
 
-#: includes/Core/Admin.php:612
+#: includes/Core/Admin.php:942
 msgid "GET PRO Lifetime Access"
 msgstr ""
 
-#: includes/Core/Admin.php:617
+#: includes/Core/Admin.php:947
 msgid "No, I'll Pay Full Price Later"
 msgstr ""
 
-#: includes/Core/Admin.php:732
+#: includes/Core/Admin.php:1062
 msgid "Install Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:735
+#: includes/Core/Admin.php:1065
 msgid "Activate Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:741
+#: includes/Core/Admin.php:1071
 msgid "requires"
 msgstr ""
 
-#: includes/Core/Admin.php:742
+#: includes/Core/Admin.php:1072
 #: modules/full-site-import/Runners/ElementorContent.php:25
 #: modules/single-import/REST/Dependencies.php:123
 #: assets/js/templately.js:17
@@ -268,15 +286,15 @@ msgstr ""
 msgid "Elementor"
 msgstr ""
 
-#: includes/Core/Admin.php:743
+#: includes/Core/Admin.php:1073
 msgid "plugin to be installed and activated. Please install Elementor to continue."
 msgstr ""
 
-#: includes/Core/Admin.php:765
+#: includes/Core/Admin.php:1095
 msgid "Open settings page"
 msgstr ""
 
-#: includes/Core/Admin.php:766
+#: includes/Core/Admin.php:1096
 msgid "Templates Library"
 msgstr ""
 
@@ -2287,16 +2305,30 @@ msgstr ""
 msgid "Unknown tool: %s"
 msgstr ""
 
-#: modules/my-cloud/REST/MyClouds.php:114
+#: modules/my-cloud/REST/MyClouds.php:131
 msgid "Missing required dependency Elementor, please install before trying again."
 msgstr ""
 
-#: modules/my-cloud/REST/MyClouds.php:181
+#: modules/my-cloud/REST/MyClouds.php:198
 msgid "Invalid Item ID for download cloud item."
 msgstr ""
 
-#: modules/my-cloud/REST/MyClouds.php:239
+#: modules/my-cloud/REST/MyClouds.php:256
 msgid "Invalid Item ID for delete cloud item."
+msgstr ""
+
+#: modules/my-cloud/REST/MyClouds.php:291
+msgid "Invalid Item ID for rename cloud item."
+msgstr ""
+
+#: modules/my-cloud/REST/MyClouds.php:323
+msgid "Please enter a name for the file."
+msgstr ""
+
+#. translators: %d: the longest name allowed, in characters.
+#: modules/my-cloud/REST/MyClouds.php:330
+#, php-format
+msgid "The name should not be greater than %d characters."
 msgstr ""
 
 #: modules/my-cloud/REST/SavedTemplates.php:29
@@ -3182,6 +3214,7 @@ msgstr ""
 #: assets/js/deactivation-survey.js:1
 #: assets/js/templately.js:1
 #: assets/js/templately.js:15
+#: assets/js/templately.js:17
 #: assets/js/templately.js:20
 #: assets/js/templately.js:38
 msgid "Name"
@@ -3375,7 +3408,7 @@ msgid "Workspace name cannot be empty."
 msgstr ""
 
 #: modules/workspaces/REST/WorkSpaces.php:222
-msgid "You should provide a valid WorkSpace ID."
+msgid "You should provide a valid Workspace ID."
 msgstr ""
 
 #: modules/workspaces/REST/WorkSpaces.php:250
@@ -4174,12 +4207,19 @@ msgid "You want to delete the file from your cloud."
 msgstr ""
 
 #: assets/js/templately.js:1
-#: assets/js/templately.js:14
+msgid "Account Synced"
+msgstr ""
+
+#: assets/js/templately.js:1
+#: assets/js/templately.js:17
+msgid "Success"
+msgstr ""
+
+#: assets/js/templately.js:1
 msgid "Workspace..."
 msgstr ""
 
 #: assets/js/templately.js:1
-#: assets/js/templately.js:14
 msgid "Your Site"
 msgstr ""
 
@@ -4220,11 +4260,11 @@ msgid "Successfully Moved"
 msgstr ""
 
 #: assets/js/templately.js:1
-msgid "Your file has been copied to a WorkSpace called: "
+msgid "Your file has been copied to a Workspace called: "
 msgstr ""
 
 #: assets/js/templately.js:1
-msgid "Your file has been moved to a WorkSpace called: "
+msgid "Your file has been moved to a Workspace called: "
 msgstr ""
 
 #: assets/js/templately.js:1
@@ -4264,6 +4304,18 @@ msgid "Something went wrong regarding deleting your file. Try later or "
 msgstr ""
 
 #: assets/js/templately.js:1
+msgid "Rename template"
+msgstr ""
+
+#: assets/js/templately.js:1
+msgid "Successfully Renamed!"
+msgstr ""
+
+#: assets/js/templately.js:1
+msgid "Your file has been renamed."
+msgstr ""
+
+#: assets/js/templately.js:1
 #: assets/js/templately.js:2
 #: assets/js/templately.js:14
 #: assets/js/templately.js:17
@@ -4277,11 +4329,7 @@ msgid "Download"
 msgstr ""
 
 #: assets/js/templately.js:1
-msgid "Copy to WorkSpace"
-msgstr ""
-
-#: assets/js/templately.js:1
-msgid "Move to WorkSpace"
+msgid "Rename"
 msgstr ""
 
 #: assets/js/templately.js:1
@@ -4749,6 +4797,7 @@ msgid "Edit detected information"
 msgstr ""
 
 #: assets/js/templately.js:2
+#: assets/js/templately.js:17
 #: assets/js/templately.js:20
 msgid "Save"
 msgstr ""
@@ -6384,6 +6433,7 @@ msgid "Add New Condition"
 msgstr ""
 
 #: assets/js/templately.js:14
+#: assets/js/templately.js:17
 #: assets/js/templately.js:38
 msgid "Saving..."
 msgstr ""
@@ -6402,15 +6452,6 @@ msgstr ""
 
 #: assets/js/templately.js:14
 msgid "Logo"
-msgstr ""
-
-#: assets/js/templately.js:14
-msgid "Account Synced"
-msgstr ""
-
-#: assets/js/templately.js:14
-#: assets/js/templately.js:17
-msgid "Success"
 msgstr ""
 
 #: assets/js/templately.js:14
@@ -6964,6 +7005,10 @@ msgid "Templates you save to My Cloud will show up here."
 msgstr ""
 
 #: assets/js/templately.js:17
+msgid "Name can be up to 191 characters."
+msgstr ""
+
+#: assets/js/templately.js:17
 #: assets/js/templately.js:19
 #: assets/js/templately.js:38
 msgid "My Clouds"
@@ -6972,12 +7017,12 @@ msgstr ""
 #: assets/js/templately.js:17
 #: assets/js/templately.js:19
 #: assets/js/templately.js:38
-msgid "My WorkSpace"
+msgid "My Workspace"
 msgstr ""
 
 #: assets/js/templately.js:17
 #: assets/js/templately.js:38
-msgid "Shared WorkSpace"
+msgid "Shared Workspace"
 msgstr ""
 
 #: assets/js/templately.js:17
@@ -7094,6 +7139,10 @@ msgid "My Cloud Status"
 msgstr ""
 
 #: assets/js/templately.js:17
+msgid "Something went wrong while renaming your file. Please try again."
+msgstr ""
+
+#: assets/js/templately.js:17
 msgid "Thumbnail"
 msgstr ""
 
@@ -7159,10 +7208,6 @@ msgstr ""
 
 #: assets/js/templately.js:17
 msgid "Sign out"
-msgstr ""
-
-#: assets/js/templately.js:17
-msgid "My Workspace"
 msgstr ""
 
 #: assets/js/templately.js:17
@@ -7376,10 +7421,6 @@ msgstr ""
 
 #: assets/js/templately.js:20
 msgid "Failed to Update Settings"
-msgstr ""
-
-#: assets/js/templately.js:20
-msgid "Dismiss"
 msgstr ""
 
 #: assets/js/templately.js:20
@@ -7701,7 +7742,7 @@ msgid "My Cloud Items"
 msgstr ""
 
 #: assets/js/templately.js:27
-msgid "WorkSpaces"
+msgid "Workspaces"
 msgstr ""
 
 #: assets/js/templately.js:27
@@ -7808,6 +7849,10 @@ msgstr ""
 #: assets/js/templately.js:29
 #, js-format
 msgid "from %s"
+msgstr ""
+
+#: assets/js/templately.js:29
+msgid "Unlimited Workspace"
 msgstr ""
 
 #. translators: %s: plugin name(s), e.g. "Essential Blocks Pro"
@@ -8174,7 +8219,7 @@ msgid "Utilities"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "The WorkSpace will be permanently deleted."
+msgid "The Workspace will be permanently deleted."
 msgstr ""
 
 #: assets/js/templately.js:38
@@ -8251,7 +8296,7 @@ msgid "Workspace Created"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "You have created a WorkSpace called"
+msgid "You have created a Workspace called"
 msgstr ""
 
 #: assets/js/templately.js:38
@@ -8304,10 +8349,6 @@ msgid "Workspace"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "Shared Workspace"
-msgstr ""
-
-#: assets/js/templately.js:38
 msgid "Select Templates:"
 msgstr ""
 
@@ -8340,7 +8381,7 @@ msgid "Edit Workspace"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "You have successfully saved your WorkSpace changes."
+msgid "You have successfully saved your Workspace changes."
 msgstr ""
 
 #: assets/js/templately.js:38
@@ -8352,11 +8393,11 @@ msgid "Something went wrong while editing workspace for you. Try later or "
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "You have deleted a WorkSpace from your account."
+msgid "You have deleted a Workspace from your account."
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "Something went wrong regarding deleting your WorkSpace. Try later or "
+msgid "Something went wrong regarding deleting your Workspace. Try later or "
 msgstr ""
 
 #: assets/js/templately.js:38
@@ -8388,7 +8429,7 @@ msgid "No files found"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "No files found in this WorkSpace."
+msgid "No files found in this Workspace."
 msgstr ""
 
 #: assets/js/templately.js:38
@@ -8424,7 +8465,7 @@ msgid "Select Workspace"
 msgstr ""
 
 #: assets/js/templately.js:38
-msgid "No WorkSpace Found"
+msgid "No Workspace Found"
 msgstr ""
 
 #: assets/js/templately.js:38
